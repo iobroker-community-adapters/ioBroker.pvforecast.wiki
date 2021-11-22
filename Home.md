@@ -7,11 +7,7 @@ Welcome to the ioBroker.pvforecast wiki!
 
 
 Example - Vis import Widget (table and graph)
-
-
-
-
-
+![vis example](https://github.com/Patrick-Walther/ioBroker.pvforecast/blob/main/Picture/vis_example.GIF)
 /*
 JSON Graph and JSON Table template
 please import the text as "widget impoert"
