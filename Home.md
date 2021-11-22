@@ -1,9 +1,7 @@
 Welcome to the ioBroker.pvforecast wiki!
 
-
-
-
-
+here you can find some example config for the adapter.
+[example adapter config ](https://github.com/Patrick-Walther/ioBroker.pvforecast/blob/main/Picture/system.adapter.pvforecast.0.json)
 
 
 Example - Vis import Widget (table and graph)
